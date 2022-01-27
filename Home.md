@@ -4,8 +4,8 @@ Welcome to the auto-attendance-check wiki!
 
 ## core
 
-need python 3.8 or later
-if you don't use `windows x86_64`, `macOS x86_64`, `linux x86_64`, you need to build [mediapipe python](https://google.github.io/mediapipe/getting_started/python.html#building-mediapipe-python-package)
+- need python 3.8 or later
+- if you don't use `windows x86_64`, `macOS x86_64`, `linux x86_64`, you need to build [mediapipe python](https://google.github.io/mediapipe/getting_started/python.html#building-mediapipe-python-package)
 
 ```sh
 pip install git+https://github.com/2021-NITGC-4J-H/auto-attendance-check/tree/main/auto-attendance-check@main
